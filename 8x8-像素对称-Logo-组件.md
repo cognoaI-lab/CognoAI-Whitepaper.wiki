@@ -1,4 +1,7 @@
 # 8x8 像素对称 Logo 组件
+## 效果预览
+![Logo](https://raw.githubusercontent.com/cognoaI-lab/CognoAI-Whitepaper/main/logo.png)
+
 ## 组件定位
 Cogno AI 项目核心视觉标识组件，纯代码实现 8x8 像素对称 Logo，无外部资源依赖，可独立预览与工程内集成。
 
